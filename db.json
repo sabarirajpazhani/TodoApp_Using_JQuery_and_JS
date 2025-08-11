@@ -1,0 +1,31 @@
+{
+  "tasks": [
+    {
+      "id": "e3f0",
+      "title": "Coding",
+      "description": "Practice leetcode problems",
+      "priority": "2",
+      "createdDate": "2025-08-07T05:08:27.175Z",
+      "isDone": "NO",
+      "updatedDate": "null"
+    },
+    {
+      "id": "cc65",
+      "title": "leasrn js",
+      "description": "cover all topics",
+      "priority": "1",
+      "createdDate": "2025-08-07T05:23:36.199Z",
+      "isDone": "NO",
+      "updatedDate": "null"
+    },
+    {
+      "id": "453a",
+      "title": "develop",
+      "description": "Develop the blog website",
+      "priority": "4",
+      "createdDate": "2025-08-07T05:32:36.061Z",
+      "isDone": "YES",
+      "updatedDate": "null"
+    }
+  ]
+}
